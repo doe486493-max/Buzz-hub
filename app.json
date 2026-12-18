@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "BuzzHub",
+    "slug": "buzzhub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.doe486493max.buzzhub",
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-video"
+    ]
+  }
+}
