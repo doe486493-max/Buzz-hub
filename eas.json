@@ -1,21 +1,27 @@
 {
-  "cli": {
-    "version": ">= 13.0.0"
-  },
-  "build": {
-    "development": {
-      "developmentClient": true,
-      "distribution": "internal"
+  "expo": {
+    "name": "BuzzHub",
+    "slug": "buzzhub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.doe486493max.buzzhub",
+      "permissions": [
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
-    "preview": {
-      "node": "22.0.0",
-      "env": {
-        "EAS_NO_FROZEN_LOCKFILE": "1"
-      },
-      "android": {
-        "buildType": "apk"
+    "plugins": [
+      "expo-image-picker",
+      "expo-video"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "824fe658-b797-4815-b5fe-94b31dfa8988"
       }
     }
   }
 }
-
